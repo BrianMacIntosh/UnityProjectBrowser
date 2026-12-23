@@ -55,7 +55,7 @@ namespace ProjectBrowser
 						continue;
 					}
 
-					long fileId = long.Parse(documentNode.Anchor);
+					long fileId = long.Parse(documentNode.Anchor.ToString());
 					UnityObjectKey key = new UnityObjectKey(guid, fileId);
 					KeyValuePair<YamlNode, YamlNode> rootNode = documentNode.Children.First();
 					YamlScalarNode rootNodeScalar = (YamlScalarNode)rootNode.Key;
